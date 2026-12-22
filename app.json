@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Deutsch Master",
+    "slug": "deutsch-master",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F5F7F2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.deutschmaster.app"
+    },
+    "android": {
+      "package": "com.deutschmaster.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F7F2"
+      }
+    },
+    "plugins": [
+      "@react-native-async-storage/async-storage"
+    ]
+  }
+}
